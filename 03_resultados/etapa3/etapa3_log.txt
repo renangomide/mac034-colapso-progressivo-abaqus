@@ -1,0 +1,96 @@
+14:54:37 === ETAPA 3 - inicio ===
+14:54:37 plano: 1 modelo inicial + 12 projetos do estudo parametrico + ate 30 avaliacoes da otimizacao
+14:54:37        (cada projeto = 4 simulacoes, uns 2-3 min; acompanhe tambem o arquivo etapa3_log.txt)
+14:54:37 cache: 116 simulacoes carregadas de etapa3_cache.csv
+14:54:37 --- ETAPA 1/3: modelo inicial ---
+14:54:37 >>> avaliacao 1 [inicial]: h_vigas=ORIGINAL h_pilares=ORIGINAL  (decorrido 0.0 min)
+14:54:37 aval   1 [inicial     ] hv=ORIGINAL hp=ORIGINAL | M=84055.5 kg | sigma_pior=260.2 MPa | g_max=-0.097 | VIAVEL | F=1.00000 (cache)
+14:54:37 --- ETAPA 2/3: estudo parametrico (12 projetos) ---
+14:54:37 >>> avaliacao 2 [parametrico]: h_vigas=0.500 h_pilares=0.330  (decorrido 0.0 min)
+14:54:37 aval   2 [parametrico ] hv=0.500 hp=0.330 | M=82242.8 kg | sigma_pior=295.8 MPa | g_max=+0.027 | inviavel | F=1.15470 (cache)
+14:54:37 >>> avaliacao 3 [parametrico]: h_vigas=0.500 h_pilares=0.450  (decorrido 0.0 min)
+14:54:37 aval   3 [parametrico ] hv=0.500 hp=0.450 | M=82982.1 kg | sigma_pior=296.0 MPa | g_max=+0.028 | inviavel | F=1.16073 (cache)
+14:54:37 >>> avaliacao 4 [parametrico]: h_vigas=0.500 h_pilares=0.600  (decorrido 0.0 min)
+14:54:37 aval   4 [parametrico ] hv=0.500 hp=0.600 | M=83906.3 kg | sigma_pior=296.2 MPa | g_max=+0.028 | inviavel | F=1.17173 (cache)
+14:54:37 >>> avaliacao 5 [parametrico]: h_vigas=0.600 h_pilares=0.330  (decorrido 0.0 min)
+14:54:37 aval   5 [parametrico ] hv=0.600 hp=0.330 | M=83023.7 kg | sigma_pior=288.8 MPa | g_max=+0.003 | inviavel | F=0.99773 (cache)
+14:54:37 >>> avaliacao 6 [parametrico]: h_vigas=0.600 h_pilares=0.450  (decorrido 0.0 min)
+14:54:37 aval   6 [parametrico ] hv=0.600 hp=0.450 | M=83763.0 kg | sigma_pior=288.9 MPa | g_max=+0.003 | inviavel | F=1.00784 (cache)
+14:54:37 >>> avaliacao 7 [parametrico]: h_vigas=0.600 h_pilares=0.600  (decorrido 0.0 min)
+14:54:37 aval   7 [parametrico ] hv=0.600 hp=0.600 | M=84687.1 kg | sigma_pior=289.0 MPa | g_max=+0.003 | inviavel | F=1.01978 (cache)
+14:54:37 >>> avaliacao 8 [parametrico]: h_vigas=0.700 h_pilares=0.330  (decorrido 0.0 min)
+14:54:37 aval   8 [parametrico ] hv=0.700 hp=0.330 | M=83804.5 kg | sigma_pior=256.1 MPa | g_max=-0.111 | VIAVEL | F=0.99701 (cache)
+14:54:37 >>> avaliacao 9 [parametrico]: h_vigas=0.700 h_pilares=0.450  (decorrido 0.0 min)
+14:54:37 aval   9 [parametrico ] hv=0.700 hp=0.450 | M=84656.4 kg | sigma_pior=258.6 MPa | g_max=-0.102 | VIAVEL | F=1.00715 (cache)
+14:54:37 >>> avaliacao 10 [parametrico]: h_vigas=0.700 h_pilares=0.600  (decorrido 0.0 min)
+14:54:37 aval  10 [parametrico ] hv=0.700 hp=0.600 | M=86204.6 kg | sigma_pior=262.9 MPa | g_max=-0.087 | VIAVEL | F=1.02557 (cache)
+14:54:37 >>> avaliacao 11 [parametrico]: h_vigas=0.850 h_pilares=0.330  (decorrido 0.0 min)
+14:54:37 aval  11 [parametrico ] hv=0.850 hp=0.330 | M=85760.5 kg | sigma_pior=226.5 MPa | g_max=-0.213 | VIAVEL | F=1.02028 (cache)
+14:54:37 >>> avaliacao 12 [parametrico]: h_vigas=0.850 h_pilares=0.450  (decorrido 0.0 min)
+14:54:37 aval  12 [parametrico ] hv=0.850 hp=0.450 | M=86999.0 kg | sigma_pior=213.5 MPa | g_max=-0.259 | VIAVEL | F=1.03502 (cache)
+14:54:37 >>> avaliacao 13 [parametrico]: h_vigas=0.850 h_pilares=0.600  (decorrido 0.0 min)
+14:54:37 aval  13 [parametrico ] hv=0.850 hp=0.600 | M=88547.1 kg | sigma_pior=218.9 MPa | g_max=-0.240 | VIAVEL | F=1.05344 (cache)
+14:54:37 --- ETAPA 3/3: otimizacao (Nelder-Mead, ate 30 avaliacoes) ---
+14:54:37 semente da otimizacao: hv=0.700 hp=0.330
+14:54:37 >>> avaliacao 14 [otimizacao]: h_vigas=0.700 h_pilares=0.330  (decorrido 0.0 min)
+14:54:37 aval  14 [otimizacao  ] hv=0.700 hp=0.330 | M=83804.5 kg | sigma_pior=256.1 MPa | g_max=-0.111 | VIAVEL | F=0.99701 (cache)
+14:54:37 >>> avaliacao 15 [otimizacao]: h_vigas=0.755 h_pilares=0.330  (decorrido 0.0 min)
+14:54:37 aval  15 [otimizacao  ] hv=0.755 hp=0.330 | M=84276.9 kg | sigma_pior=235.5 MPa | g_max=-0.182 | VIAVEL | F=1.00263 (cache)
+14:54:37 >>> avaliacao 16 [otimizacao]: h_vigas=0.700 h_pilares=0.357  (decorrido 0.0 min)
+14:54:37 aval  16 [otimizacao  ] hv=0.700 hp=0.357 | M=83970.9 kg | sigma_pior=256.9 MPa | g_max=-0.108 | VIAVEL | F=0.99899 (cache)
+14:54:37 >>> avaliacao 17 [otimizacao]: h_vigas=0.645 h_pilares=0.357  (decorrido 0.0 min)
+14:54:37 aval  17 [otimizacao  ] hv=0.645 hp=0.357 | M=83541.4 kg | sigma_pior=280.9 MPa | g_max=-0.025 | VIAVEL | F=0.99388 (cache)
+14:54:37 >>> avaliacao 18 [otimizacao]: h_vigas=0.590 h_pilares=0.370  (decorrido 0.0 min)
+14:54:37 aval  18 [otimizacao  ] hv=0.590 hp=0.370 | M=83192.0 kg | sigma_pior=289.2 MPa | g_max=+0.004 | inviavel | F=1.00457 (cache)
+14:54:37 >>> avaliacao 19 [otimizacao]: h_vigas=0.645 h_pilares=0.330  (decorrido 0.0 min)
+14:54:37 aval  19 [otimizacao  ] hv=0.645 hp=0.330 | M=83375.0 kg | sigma_pior=280.2 MPa | g_max=-0.027 | VIAVEL | F=0.99190 (cache)
+14:54:37 >>> avaliacao 20 [otimizacao]: h_vigas=0.617 h_pilares=0.330  (decorrido 0.0 min)
+14:54:37 aval  20 [otimizacao  ] hv=0.617 hp=0.330 | M=83156.4 kg | sigma_pior=288.3 MPa | g_max=+0.001 | inviavel | F=0.99246 (cache)
+14:54:37 >>> avaliacao 21 [otimizacao]: h_vigas=0.590 h_pilares=0.357  (decorrido 0.0 min)
+14:54:37 aval  21 [otimizacao  ] hv=0.590 hp=0.357 | M=83111.9 kg | sigma_pior=289.2 MPa | g_max=+0.004 | inviavel | F=1.00390 (cache)
+14:54:37 >>> avaliacao 22 [otimizacao]: h_vigas=0.672 h_pilares=0.337  (decorrido 0.0 min)
+14:54:37 aval  22 [otimizacao  ] hv=0.672 hp=0.337 | M=83629.0 kg | sigma_pior=268.1 MPa | g_max=-0.069 | VIAVEL | F=0.99493 (cache)
+14:54:37 >>> avaliacao 23 [otimizacao]: h_vigas=0.617 h_pilares=0.350  (decorrido 0.0 min)
+14:54:37 aval  23 [otimizacao  ] hv=0.617 hp=0.350 | M=83279.6 kg | sigma_pior=288.4 MPa | g_max=+0.001 | inviavel | F=0.99425 (cache)
+14:54:37 >>> avaliacao 24 [otimizacao]: h_vigas=0.631 h_pilares=0.347  (decorrido 0.0 min)
+14:54:37 aval  24 [otimizacao  ] hv=0.631 hp=0.347 | M=83370.5 kg | sigma_pior=287.4 MPa | g_max=-0.002 | VIAVEL | F=0.99185 (cache)
+14:54:37 >>> avaliacao 25 [otimizacao]: h_vigas=0.631 h_pilares=0.330  (decorrido 0.0 min)
+14:54:37 aval  25 [otimizacao  ] hv=0.631 hp=0.330 | M=83265.7 kg | sigma_pior=287.0 MPa | g_max=-0.003 | VIAVEL | F=0.99060 (cache)
+14:54:37 >>> avaliacao 26 [otimizacao]: h_vigas=0.624 h_pilares=0.330  (decorrido 0.0 min)
+14:54:37 aval  26 [otimizacao  ] hv=0.624 hp=0.330 | M=83211.1 kg | sigma_pior=288.1 MPa | g_max=+0.000 | inviavel | F=0.99089 (cache)
+14:54:37 >>> avaliacao 27 [otimizacao]: h_vigas=0.617 h_pilares=0.347  (decorrido 0.0 min)
+14:54:37 aval  27 [otimizacao  ] hv=0.617 hp=0.347 | M=83261.1 kg | sigma_pior=288.3 MPa | g_max=+0.001 | inviavel | F=0.99399 (cache)
+14:54:37 >>> avaliacao 28 [otimizacao]: h_vigas=0.638 h_pilares=0.334  (decorrido 0.0 min)
+14:54:37 aval  28 [otimizacao  ] hv=0.638 hp=0.334 | M=83345.0 kg | sigma_pior=283.7 MPa | g_max=-0.015 | VIAVEL | F=0.99155 (cache)
+14:54:37 >>> avaliacao 29 [otimizacao]: h_vigas=0.638 h_pilares=0.330  (decorrido 0.0 min)
+14:54:37 aval  29 [otimizacao  ] hv=0.638 hp=0.330 | M=83320.4 kg | sigma_pior=283.6 MPa | g_max=-0.015 | VIAVEL | F=0.99125 (cache)
+14:54:37 >>> avaliacao 30 [otimizacao]: h_vigas=0.631 h_pilares=0.330  (decorrido 0.0 min)
+14:54:37 aval  30 [otimizacao  ] hv=0.631 hp=0.330 | M=83265.7 kg | sigma_pior=287.0 MPa | g_max=-0.003 | VIAVEL | F=0.99060 (cache)
+14:54:37 >>> avaliacao 31 [otimizacao]: h_vigas=0.624 h_pilares=0.330  (decorrido 0.0 min)
+14:54:37 aval  31 [otimizacao  ] hv=0.624 hp=0.330 | M=83211.1 kg | sigma_pior=288.1 MPa | g_max=+0.000 | inviavel | F=0.99089 (cache)
+14:54:37 >>> avaliacao 32 [otimizacao]: h_vigas=0.628 h_pilares=0.330  (decorrido 0.0 min)
+14:54:37 aval  32 [otimizacao  ] hv=0.628 hp=0.330 | M=83242.3 kg | sigma_pior=288.0 MPa | g_max=+0.000 | inviavel | F=0.99051 (cache)
+14:54:37 Nelder-Mead: convergiu (simplex 0.0062, dispersao F 8.95e-05)
+14:54:37 === MELHOR SOLUCAO: hv=0.631 m, hp=0.330 m | M=83265.7 kg (inicial 84055.5 kg, -0.94%) | sigma_pior=287.0 MPa ===
+14:54:37 >>> avaliacao 33 [verificacao_inicial]: h_vigas=ORIGINAL h_pilares=ORIGINAL  (decorrido 0.0 min)
+14:54:37       C12    simulando...
+14:55:19       C12    ok  | sigma_max = 246.3 MPa | massa = 83655.9 kg | 37 s
+14:55:19       C11    simulando...
+14:55:38       C11    ok  | sigma_max = 255.9 MPa | massa = 84055.5 kg | 16 s
+14:55:38       C12_NC simulando...
+14:56:05       C12_NC ok  | sigma_max = 246.3 MPa | massa = 83655.9 kg | 23 s
+14:56:05       C11_NC simulando...
+14:56:20       C11_NC ok  | sigma_max = 260.2 MPa | massa = 84055.5 kg | 13 s
+14:56:20 aval  33 [verificacao_inicial] hv=ORIGINAL hp=ORIGINAL | M=84055.5 kg | sigma_pior=260.2 MPa | g_max=-0.097 | VIAVEL | F=1.00000 (simulado)
+14:56:20 >>> avaliacao 34 [verificacao_otimo]: h_vigas=0.631 h_pilares=0.330  (decorrido 1.7 min)
+14:56:20       C12    simulando...
+14:56:54       C12    ok  | sigma_max = 267.5 MPa | massa = 82340.4 kg | 29 s
+14:56:54       C11    simulando...
+14:57:13       C11    ok  | sigma_max = 283.2 MPa | massa = 83265.7 kg | 17 s
+14:57:13       C12_NC simulando...
+14:57:47       C12_NC ok  | sigma_max = 267.6 MPa | massa = 82340.4 kg | 24 s
+14:57:47       C11_NC simulando...
+14:58:14       C11_NC ok  | sigma_max = 287.0 MPa | massa = 83265.7 kg | 23 s
+14:58:14 aval  34 [verificacao_otimo] hv=0.631 hp=0.330 | M=83265.7 kg | sigma_pior=287.0 MPa | g_max=-0.003 | VIAVEL | F=0.99060 (simulado)
+14:58:14 conferencia: sigma_pior inicial 260.16 x 260.16 | otimo 287.01 x 287.01 MPa (esperado: iguais)
+14:58:16 === fim - tempo total 3.6 min ===

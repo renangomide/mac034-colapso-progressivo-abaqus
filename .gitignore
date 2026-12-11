@@ -1,0 +1,30 @@
+# Arquivos temporários do solver Abaqus
+*.odb
+*.sta
+*.msg
+*.dat
+*.com
+*.prt
+*.sim
+*.lck
+*.rpy
+*.rpy.*
+*.jnl
+*.rec
+*.stt
+*.mdl
+*.pac
+*.res
+*.abq
+*.sel
+abaqus*.log
+runs_etapa3/
+jobs_etapa2/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
